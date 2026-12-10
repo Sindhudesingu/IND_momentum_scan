@@ -1,4 +1,1 @@
-Exchange,Symbol,Company,Date,Close,3_Session_Return_%,Positive_Days_3D,02-Dec-2026_%,03-Dec-2026_%,04-Dec-2026_%,07-Dec-2026_%,RSI_14,RSI_Status,DMA_20,Avg_Volume_20D,Latest_Volume,Volume_Multiple,Avg_Turnover_20D_Rs,Strict,Early
-NSE,CORONA,CORONA Remedies Limited,2026-12-07,2575.4,18.0,3,0.65,3.15,5.03,8.91,67.75,Preferred,2323.64,107957,480090,4.45,247408735.0,True,True
-NSE,RMDRIP,R M Drip and Sprinklers Systems Limited,2026-12-07,21.04,16.82,3,0.11,3.5,4.56,7.95,67.51,Preferred,18.12,572695,6097263,10.65,10159101.0,True,True
-NSE,HINDWAREAP,Hindware Home Innovation Limited,2026-12-07,185.16,11.75,3,-1.12,3.31,3.3,4.71,66.26,Preferred,166.25,184983,415390,2.25,31758617.0,True,True
+Exchange,Symbol,Company,Date,Close,3_Session_Return_%,Positive_Days_3D,03-Dec-2026_%,04-Dec-2026_%,07-Dec-2026_%,08-Dec-2026_%,RSI_14,RSI_Status,DMA_20,Avg_Volume_20D,Latest_Volume,Volume_Multiple,Avg_Turnover_20D_Rs,Strict,Early
